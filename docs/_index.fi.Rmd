@@ -23,7 +23,7 @@ plot(cars)
   <div class="card-body">
  <a class = "laake-link" href="https://kelaresearchandanalytics.shinyapps.io/korona_atc_app/" title="Avaa sovellus"><h5 class="card-title">Reseptilääkkeiden ostot ATC-luokittain<i class="bi-chevron-right"></i></h5></a>
   <p class="card-text">Voit verrata sairausvakuutuksesta korvattavien reseptilääkkeiden kustannuksia, ostomääriä ja ostajien määriä viikkotasolla vuosien 2019-2021 välillä ATC-luokituksen tasoilla 1-5..</p>
-  </div>
+   </div>
   </div>
  </div>
  <div class="col-sm-4">
@@ -38,7 +38,7 @@ plot(cars)
 
  <div class="col-sm-4">
   <div class="card" style="width: 100%;">
-  <a class = "laake-link" href="https://hva-tietopaketti.kela.fi/" title="Avaa sovellus uuteen välilehteen"><img class="card-img-top" src="https://hva-tietopaketti.kela.fi/img/hva_preview.png" width="100%"></a>
+  <a class = "laake-link" href="https://hva-tietopaketti.kela.fi/" title="Avaa sovellus uuteen välilehteen"><img class="card-img-top" src="hva_tietopaketti.png" width="100%"></a>
   <div class="card-body">
   <a class = "laake-link" href="https://hva-tietopaketti.kela.fi/" title="Avaa sovellus"><h5 class="card-title">Hyvinvointialueiden tietopaketti<i class="bi-chevron-right"></i></h5></a>
   <p class="card-text">Kelan etuuksien tilastotietoja hyvinvointialueittain</p>
